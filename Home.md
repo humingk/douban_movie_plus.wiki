@@ -7,7 +7,7 @@ Welcome to the douban_movie wiki!
 
 - 2.[菜鸟教程-HTML5](http://www.runoob.com/html/html5-intro.html)
 
-- 3.[流程](https://www.cnblogs.com/piuba/archive/2012/04/11/2442116.html)
+- 3.[web项目开发流程及规范](https://www.cnblogs.com/piuba/archive/2012/04/11/2442116.html)
 
 - ...
 
