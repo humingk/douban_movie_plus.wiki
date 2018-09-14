@@ -20,8 +20,12 @@ Welcome to the douban_movie wiki!
 
 - 了解更多关于git
 
+  [GitHub 多人协作开发 三种方式](https://cloud.tencent.com/developer/article/1153841)我们采用第三种
+
   [图文详解如何利用Git+Github进行团队协作开发](https://zhuanlan.zhihu.com/p/23478654)
+
+  [Git教程](http://www.runoob.com/git/git-tutorial.html)
 
   [廖雪峰Git教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
   
-
+  
