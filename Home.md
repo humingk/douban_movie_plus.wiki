@@ -6,6 +6,9 @@ Welcome to the douban_movie wiki!
 - 1.[豆瓣电影官网](https://movie.douban.com/)
 
 - 2.[菜鸟教程-HTML5](http://www.runoob.com/html/html5-intro.html)
+
+- 3.[流程](https://www.cnblogs.com/piuba/archive/2012/04/11/2442116.html)
+
 - ...
 
 版本控制
