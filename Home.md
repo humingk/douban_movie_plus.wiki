@@ -11,11 +11,17 @@ Welcome to the douban_movie wiki!
 版本控制
 ===
 - 将github上的仓库clone到IDEA中，将IDEA中的代码Push到github上仓库中（**必看**）
+
   [Git以及GitHub的集成与使用](https://blog.csdn.net/nextyu/article/details/52008020)
+
   [Intellij IDEA 提交代码到远程GitHub仓库](https://my.oschina.net/lujianing/blog/180728)
+
   [MyEclipse中Git的使用](https://www.jianshu.com/p/5a420bf029a0)
+
 - 了解更多关于git(**选看**)
+
   [图文详解如何利用Git+Github进行团队协作开发](https://zhuanlan.zhihu.com/p/23478654)
+
   [廖雪峰Git教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
   
 
