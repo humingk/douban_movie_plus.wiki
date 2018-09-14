@@ -18,7 +18,7 @@ Welcome to the douban_movie wiki!
 
   [MyEclipse中Git的使用](https://www.jianshu.com/p/5a420bf029a0)
 
-- 了解更多关于git(**选看**)
+- 了解更多关于git
 
   [图文详解如何利用Git+Github进行团队协作开发](https://zhuanlan.zhihu.com/p/23478654)
 
