@@ -8,6 +8,8 @@ Welcome to the douban_movie wiki!
 类似项目
 ---
 
+
+- [vue2.0 豆瓣电影项目实战](https://github.com/chenwenjin888/vue-movie)
 - [基于MEAN的仿豆瓣电影网站开发实战（1）](https://blog.csdn.net/lilythy2016/article/details/52810082)
 - [基于MEAN框架的仿豆瓣电影开发实战（2）](https://blog.csdn.net/lilythy2016/article/details/52818676)
 
