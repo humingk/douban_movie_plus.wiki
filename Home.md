@@ -3,16 +3,23 @@ Welcome to the douban_movie wiki!
 教程分享
 ===
 
-- 1.[豆瓣电影官网](https://movie.douban.com/)
-
-- 2.[菜鸟教程-HTML5](http://www.runoob.com/html/html5-intro.html)
-
 - 3.[web项目开发流程及规范](https://www.cnblogs.com/piuba/archive/2012/04/11/2442116.html)
 
-- ...
+类似项目
+---
+
 - [基于MEAN的仿豆瓣电影网站开发实战（1）](https://blog.csdn.net/lilythy2016/article/details/52810082)
 - [基于MEAN框架的仿豆瓣电影开发实战（2）](https://blog.csdn.net/lilythy2016/article/details/52818676)
 
+豆瓣电影API
+---
+
+- [豆瓣电影官方 豆瓣开发者 API_V2](https://developers.douban.com/wiki/?title=api_v2)
+- [豆瓣电影api详解](https://github.com/jokermonn/-Api/blob/master/DoubanMovie.md)
+- [豆瓣电影api_URL](https://github.com/veryyoung/movie/blob/master/douban%20api.md)
+- [如何通过豆瓣API获取图书和电影列表](http://www.cnblogs.com/justinw/archive/2012/03/16/doubanapi.html)
+- [第七期 · 实践：豆瓣影视查询（3）- 理解与调试豆瓣API](https://zhuanlan.zhihu.com/p/27233287)
+- []()
 
 版本控制
 ===
