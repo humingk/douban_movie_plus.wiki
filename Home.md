@@ -10,18 +10,29 @@ Welcome to the douban_movie wiki!
 
 
 - [vue2.0 豆瓣电影项目实战](https://github.com/chenwenjin888/vue-movie)
+- [Vue豆瓣电影浏览器端渲染](https://github.com/muwoo/doubanMovie)--API请求转发配置
 - [基于MEAN的仿豆瓣电影网站开发实战（1）](https://blog.csdn.net/lilythy2016/article/details/52810082)
 - [基于MEAN框架的仿豆瓣电影开发实战（2）](https://blog.csdn.net/lilythy2016/article/details/52818676)
+- [**豆瓣电影 + IMDb + 烂番茄**](https://github.com/lisongx/doubanIMDb)
+
+
 
 豆瓣电影API
 ---
 
 - [豆瓣电影官方 豆瓣开发者 API_V2](https://developers.douban.com/wiki/?title=api_v2)
-- [豆瓣电影api详解](https://github.com/jokermonn/-Api/blob/master/DoubanMovie.md)
+- [**豆瓣电影api详解**](https://github.com/jokermonn/-Api/blob/master/DoubanMovie.md)
 - [豆瓣电影api_URL](https://github.com/veryyoung/movie/blob/master/douban%20api.md)
 - [如何通过豆瓣API获取图书和电影列表](http://www.cnblogs.com/justinw/archive/2012/03/16/doubanapi.html)
 - [第七期 · 实践：豆瓣影视查询（3）- 理解与调试豆瓣API](https://zhuanlan.zhihu.com/p/27233287)
-- []()
+- [**使用Vue.js调动豆瓣API电影模块，并渲染上页面**](https://blog.csdn.net/WiliamYao/article/details/78467500)
+
+其他API
+---
+
+- [猫眼电影api协议](https://www.jianshu.com/p/9855610eb1d4)--获取最近热门电影
+- [V电影api](https://github.com/avenwu/vplus/blob/master/doc/v%E7%94%B5%E5%BD%B1api%E6%8E%A5%E5%8F%A3.md)--微电影
+- 
 
 版本控制
 ===
