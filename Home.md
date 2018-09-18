@@ -12,6 +12,8 @@ Welcome to the douban_movie wiki!
 - ...
 - [基于MEAN的仿豆瓣电影网站开发实战（1）](https://blog.csdn.net/lilythy2016/article/details/52810082)
 - [基于MEAN框架的仿豆瓣电影开发实战（2）](https://blog.csdn.net/lilythy2016/article/details/52818676)
+
+
 版本控制
 ===
 - 将github上的仓库clone到IDEA中，将IDEA中的代码Push到github上仓库中（**必看**）
