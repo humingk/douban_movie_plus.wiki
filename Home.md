@@ -35,7 +35,7 @@ Welcome to the douban_movie wiki!
 
 - [猫眼电影api协议](https://www.jianshu.com/p/9855610eb1d4)--获取最近热门电影
 - [V电影api](https://github.com/avenwu/vplus/blob/master/doc/v%E7%94%B5%E5%BD%B1api%E6%8E%A5%E5%8F%A3.md)--微电影
-- [迅雷官方api](http://dev.open-api-auth.xunlei.com/platform?m=Developer)--用于获取下载链接的资源数
+
 - ...
 
 电影评分机制
