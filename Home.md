@@ -20,7 +20,7 @@ Welcome to the douban_movie wiki!
 
 数据库处理
 ---
-- 
+- [IMDB数据集:文档+下载](https://www.imdb.com/interfaces/)
 
 
 豆瓣电影API
