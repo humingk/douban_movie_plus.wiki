@@ -11,6 +11,7 @@ Welcome to the douban_movie wiki!
 ---
 
 - [**基于React的超高仿SPA版豆瓣电影**](https://github.com/fi3ework/react-douban-movie)
+- [基于NodeJs+MongoDB+jQuery搭建的豆瓣电影音乐网站](https://github.com/Loogeek/douban_Website)
 - [vue2.0 豆瓣电影项目实战](https://github.com/chenwenjin888/vue-movie)
 - [Vue豆瓣电影浏览器端渲染](https://github.com/muwoo/doubanMovie)--API请求转发配置
 - [基于MEAN的仿豆瓣电影网站开发实战（1）](https://blog.csdn.net/lilythy2016/article/details/52810082)
