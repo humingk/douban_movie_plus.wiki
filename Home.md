@@ -17,6 +17,7 @@ Welcome to the douban_movie wiki!
 - [基于MEAN的仿豆瓣电影网站开发实战（1）](https://blog.csdn.net/lilythy2016/article/details/52810082)
 - [基于MEAN框架的仿豆瓣电影开发实战（2）](https://blog.csdn.net/lilythy2016/article/details/52818676)
 - [**豆瓣电影 + IMDb + 烂番茄**](https://github.com/lisongx/doubanIMDb)
+- [爬虫+网站开发实例：电影票比价网](https://blog.csdn.net/zhusongziye/article/details/79659878)
 - ...
 
 数据库处理
