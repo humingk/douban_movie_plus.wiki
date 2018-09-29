@@ -25,7 +25,7 @@ Welcome to the douban_movie wiki!
 数据库处理
 ---
 - [IMDB数据集:文档+下载](https://www.imdb.com/interfaces/)
--[电影库UML图](https://www.processon.com/view/56ed4a5fe4b0881f9ac17415?fromnew=1)
+- [电影库UML图](https://www.processon.com/view/56ed4a5fe4b0881f9ac17415?fromnew=1)
 
 豆瓣电影API
 ---
