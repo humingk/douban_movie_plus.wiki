@@ -20,7 +20,7 @@ Welcome to the douban_movie wiki!
 - [爬虫+网站开发实例：电影票比价网](https://blog.csdn.net/zhusongziye/article/details/79659878)
 - ...
 
--[电影推荐系统UML图](https://www.processon.com/view/54edab80e4b020c101028ac2?fromnew=1)
+- [电影推荐系统UML图](https://www.processon.com/view/54edab80e4b020c101028ac2?fromnew=1)
 
 数据库处理
 ---
