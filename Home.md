@@ -56,6 +56,8 @@ Welcome to the douban_movie wiki!
 ===
 - 将github上的仓库clone到IDEA中，将IDEA中的代码Push到github上仓库中（**必看**）
 
+  [fork一个项目到贡献代码流程](https://www.jianshu.com/p/d4a34e55f490)
+
   [Git以及GitHub的集成与使用](https://blog.csdn.net/nextyu/article/details/52008020)
 
   [Intellij IDEA 提交代码到远程GitHub仓库](https://my.oschina.net/lujianing/blog/180728)
