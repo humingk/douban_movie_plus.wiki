@@ -52,7 +52,7 @@ Welcome to the douban_movie wiki!
 电影评分机制
 ---
 - [豆瓣电影的评分靠谱吗？——一点数据分析的视角](https://github.com/cqcn1991/movie-compare)
-
+- [协同过滤Item-based算法实现电影推荐系统](https://cloud.tencent.com/developer/article/1152196)
 
 版本控制
 ===
