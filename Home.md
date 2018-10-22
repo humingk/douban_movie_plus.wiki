@@ -43,6 +43,8 @@ Welcome to the douban_movie wiki!
 
 - [IMDB接口-pyhton包](https://imdbpy.sourceforge.io/index.html)
 - [IMDB接口-使用教程](https://7color94.github.io/2016/01/imdb-db-structure/)
+- [omdbapi](http://www.omdbapi.com/)
+
 - [猫眼电影api协议](https://www.jianshu.com/p/9855610eb1d4)--获取最近热门电影
 - [时光网api](https://github.com/jokermonn/-Api/blob/master/Time.md)
 - [V电影api](https://github.com/avenwu/vplus/blob/master/doc/v%E7%94%B5%E5%BD%B1api%E6%8E%A5%E5%8F%A3.md)--微电影
